@@ -1186,6 +1186,99 @@
             line-height: 1.75;
             margin: 0;
         }
+
+        /* ── Honours Section ────────────────────────────────────────── */
+
+        #honours {
+            scroll-margin-top: 80px;
+        }
+
+        .honours-card {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .honours-header {
+            text-align: center;
+            margin-bottom: var(--space-8);
+        }
+
+        .honours-title-row {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            margin-bottom: var(--space-2);
+        }
+
+        .honours-title-row i {
+            font-size: var(--text-3xl);
+            color: var(--accent-primary);
+        }
+
+        .honours-header h3 {
+            font-size: var(--text-2xl);
+            margin-bottom: 0;
+        }
+
+        .honours-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            margin-bottom: var(--space-4);
+            font-size: var(--text-base);
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .honours-caption {
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: var(--text-base);
+            color: var(--text-secondary);
+        }
+
+        .honours-photos {
+            display: grid;
+            grid-template-columns: 1.745fr 1fr;
+            gap: var(--space-6);
+            align-items: start;
+        }
+
+        .honours-photo-figure {
+            margin: 0;
+            min-width: 0;
+        }
+
+        .honours-photo-frame {
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            background: var(--bg-secondary);
+        }
+
+        .honours-photo-frame img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .honours-photo-caption {
+            font-size: var(--text-sm);
+            color: var(--text-secondary);
+            text-align: center;
+            margin-top: var(--space-2);
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .honours-photos {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 
@@ -1211,6 +1304,7 @@
                 <li><a href="#labs" class="nav-link">Labs</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#training" class="nav-link">Mentorship</a></li>
+                <li><a href="#honours" class="nav-link">Honours</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
                 <li>
                     <button id="theme-toggle" aria-label="Toggle Theme"
@@ -1914,7 +2008,7 @@
                     Hands-on Microsoft security simulations and awareness walkthroughs I explain on YouTube
                 </p>
                 <p id="labs-stats-line" class="reveal delay-200" style="font-size: var(--text-sm); color: var(--text-secondary); opacity: 0.7; margin-bottom: var(--space-6);">
-                    5 videos &nbsp;·&nbsp; 20 topics
+                    8 videos &nbsp;·&nbsp; 29 topics
                 </p>
 
                 <button id="labs-toggle-btn" aria-expanded="false" aria-controls="labs-expandable" class="reveal delay-300">
@@ -1961,6 +2055,12 @@
 
                 </div>
             </div>
+
+            <!-- YouTube Shorts hint -->
+            <p class="reveal" style="text-align: center; font-size: var(--text-sm); color: var(--text-secondary); margin-top: var(--space-8); margin-bottom: 0;">
+                I also post quick tips and walkthroughs as YouTube Shorts.
+                <a href="https://www.youtube.com/@TheNetworkDon/shorts" target="_blank" rel="noopener noreferrer" style="font-weight: 600; white-space: nowrap; margin-left: 0.25rem;">Watch my Shorts</a>
+            </p>
 
         </div>
     </section>
@@ -2109,6 +2209,58 @@
         </div>
     </section>
 
+    <!-- Honours Section -->
+    <section id="honours" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Honours</h2>
+            <div class="card glass-morphism honours-card reveal delay-100">
+                <div class="honours-header">
+                    <div class="honours-title-row">
+                        <i class='bx bx-award'></i>
+                        <h3>Staff of the Year</h3>
+                    </div>
+                    <div class="honours-meta">
+                        <span>Lotus Beta Analytics Nigeria Ltd.</span>
+                        <span class="badge">2026</span>
+                    </div>
+                    <p class="honours-caption">Recognized as Staff of the Year at Lotus Beta Analytics.</p>
+                </div>
+
+                <div class="honours-photos">
+                    <figure class="honours-photo-figure">
+                        <div class="honours-photo-frame">
+                            <picture>
+                                <source srcset="staff-of-the-year.webp" type="image/webp">
+                                <img
+                                    src="staff-of-the-year.jpg"
+                                    alt="Staff of the Year award announcement graphic for Raphael Omisore"
+                                    width="1243"
+                                    height="1266"
+                                    loading="lazy"
+                                >
+                            </picture>
+                        </div>
+                    </figure>
+                    <figure class="honours-photo-figure">
+                        <div class="honours-photo-frame">
+                            <picture>
+                                <source srcset="staff-of-the-year1.webp" type="image/webp">
+                                <img
+                                    src="staff-of-the-year1.jpg"
+                                    alt="Raphael Omisore receiving the Staff of the Year award from the company CEO"
+                                    width="1440"
+                                    height="2560"
+                                    loading="lazy"
+                                >
+                            </picture>
+                        </div>
+                        <figcaption class="honours-photo-caption">Receiving the award from the CEO, Mr Sunday David.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact & Footer -->
     <section id="contact" class="section bg-secondary" style="padding-bottom: var(--space-8);">
         <div class="container" style="text-align: center;">
@@ -2224,6 +2376,54 @@
                     simulated: 'After a free-book link was shared on a TikTok live, I verified it without clicking, using a manual check and then Sophos Intelix and VirusTotal. I explained typosquatting (URL hijacking), then compared a safe website with a known malicious sample link from a public malware repository on GitHub. VirusTotal flagged the malicious link and several security vendors confirmed it.',
                     takeaway: 'Verify before you click, use more than one scanner, and understand how to read vendor detections.',
                     tags: ['Typosquatting', 'VirusTotal', 'Sophos Intelix', 'Threat Intelligence', 'Security Awareness']
+                },
+                {
+                    id: 'lab-6',
+                    title: 'Block Sign-in by Device OS in Microsoft 365 (Conditional Access)',
+                    url: 'https://www.youtube.com/watch?v=uxOvR4k4gC8',
+                    thumb: 'Labs/block-sign-in.jpg',
+                    thumbWebp: 'Labs/block-sign-in.webp',
+                    thumbWidth: 1280,
+                    thumbHeight: 720,
+                    thumbAlt: 'Thumbnail: Block Sign-in by Device OS in Microsoft 365 (Conditional Access)',
+                    status: 'published',
+                    playlist: 'Microsoft Entra ID & IAM Explained',
+                    problem: 'Allowing sign-ins from any operating system widens the attack surface of Microsoft 365.',
+                    simulated: 'I created a Conditional Access policy in Microsoft Entra ID that blocks a standard user\'s sign-in to Microsoft 365 from Linux, and explained how an allow-list of approved operating systems reduces the attack surface. I also covered other controls such as device filters (for example manufacturer) and requiring a compliant device.',
+                    takeaway: 'Restricting access by device platform is a useful first filter, but it should be combined with other controls such as compliant devices.',
+                    tags: ['Conditional Access', 'Device Platform', 'Entra ID', 'Attack Surface', 'Zero Trust']
+                },
+                {
+                    id: 'lab-7',
+                    title: 'Entra ID Administrative Units Explained: Delegate Without Global Admin',
+                    url: 'https://www.youtube.com/watch?v=sVXlbpqwU8c',
+                    thumb: 'Labs/administrative-unit.jpg',
+                    thumbWebp: 'Labs/administrative-unit.webp',
+                    thumbWidth: 1280,
+                    thumbHeight: 720,
+                    thumbAlt: 'Thumbnail: Entra ID Administrative Units Explained: Delegate Without Global Admin',
+                    status: 'published',
+                    playlist: 'Microsoft Entra ID & IAM Explained',
+                    problem: 'Built-in helpdesk roles apply to the whole tenant by default, so an IT team in one office could manage users in another.',
+                    simulated: 'I created Administrative Units for different offices, added users to them, scoped a helpdesk role to one unit, and tested that the helpdesk could manage users in its own unit but not users in another office.',
+                    takeaway: 'Administrative Units delegate administration by office or department without giving anyone Global Administrator.',
+                    tags: ['Administrative Units', 'Entra ID', 'Delegated Administration', 'Least Privilege', 'Helpdesk Administrator']
+                },
+                {
+                    id: 'lab-8',
+                    title: 'Dynamic Groups in Microsoft 365 Explained: Automate Group Membership (Live Demo)',
+                    url: 'https://www.youtube.com/watch?v=r1hayO_y37Q',
+                    thumb: 'Labs/dynamic-groups-in-microsoft-365.jpg',
+                    thumbWebp: 'Labs/dynamic-groups-in-microsoft-365.webp',
+                    thumbWidth: 1280,
+                    thumbHeight: 720,
+                    thumbAlt: 'Thumbnail: Dynamic Groups in Microsoft 365 Explained: Automate Group Membership (Live Demo)',
+                    status: 'published',
+                    playlist: 'Microsoft Entra ID & IAM Explained',
+                    problem: 'Adding and removing users from groups by hand is slow and error-prone as people join, move and leave.',
+                    simulated: 'I explained what dynamic groups are, why organizations need them and what they require, then created an "Account Dept" dynamic user group with the rule (user.department -eq "Account") and showed users moving automatically from one department group to another when I changed their job info.',
+                    takeaway: 'Rule-based membership reduces admin work and errors, but it requires Entra ID P1 licensing and accurate user attributes.',
+                    tags: ['Dynamic Groups', 'Entra ID', 'Group Management', 'Automation', 'IAM']
                 }
             ];
 
@@ -2248,12 +2448,19 @@
                 var statusText = isPublished ? 'Published' : 'Coming Soon';
 
                 // Thumbnail — always render; onerror shows fallback
+                var thumbW = lab.thumbWidth || 640;
+                var thumbH = lab.thumbHeight || 360;
+                var thumbImgHtml =
+                    '<img class="lab-thumb-img" src="' + lab.thumb + '"' +
+                        ' alt="' + lab.thumbAlt + '"' +
+                        ' width="' + thumbW + '" height="' + thumbH + '" loading="lazy"' +
+                        ' onerror="this.style.display=\'none\';this.closest(\'.lab-thumb-wrapper\').querySelector(\'.lab-thumb-fallback\').style.display=\'flex\';">';
+                var thumbMediaHtml = lab.thumbWebp
+                    ? '<picture><source srcset="' + lab.thumbWebp + '" type="image/webp">' + thumbImgHtml + '</picture>'
+                    : thumbImgHtml;
                 var thumbHtml =
                     '<div class="lab-thumb-wrapper">' +
-                        '<img class="lab-thumb-img" src="' + lab.thumb + '"' +
-                            ' alt="' + lab.thumbAlt + '"' +
-                            ' width="640" height="360" loading="lazy"' +
-                            ' onerror="this.style.display=\'none\';this.parentNode.querySelector(\'.lab-thumb-fallback\').style.display=\'flex\';">' +
+                        thumbMediaHtml +
                         '<div class="lab-thumb-fallback" style="display:none;">' +
                             '<i class=\'bx bxl-youtube\'></i>' +
                             '<span>Thumbnail unavailable</span>' +
